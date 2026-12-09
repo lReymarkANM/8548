@@ -24,7 +24,7 @@ export const botConfig = {
     activities: [
       {
         name: "Watching", // required by Discord API, not shown in the client
-        state: "test",     // this is what people actually see
+        state: "Hi mate 👋",     // this is what people actually see
       },
     ],
   },
