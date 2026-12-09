@@ -101,7 +101,7 @@ export async function createInitialHelpMenu(client) {
             },
             {
                 name: '\u200B',
-                value: `-# ${botName} Made by ReymarkANM`,
+                value: `-# Made by ReymarkANM`,
                 inline: false,
             },
         ],
