@@ -43,7 +43,7 @@ export const helpBugReportButton = {
         const githubButton = new ButtonBuilder()
             .setLabel('🐛 Report Bug on Discord Server')
             .setStyle(ButtonStyle.Link)
-            .setURL('https://discord.gg/xthD2wfUgt');
+            .setURL('https://discord.gg/fpPbj5EEwU');
 
         const bugRow = new ActionRowBuilder().addComponents(githubButton);
 
