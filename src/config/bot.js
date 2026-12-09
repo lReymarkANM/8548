@@ -23,8 +23,8 @@ export const botConfig = {
     // 5 = Competing
     activities: [
       {
-        name: "Watching", // required by Discord API, not shown in the client
-        state: "Hi mate 👋",     // this is what people actually see
+        name: "ReymarkANM", // required by Discord API, not shown in the client
+        type: 3,               // Custom
       },
     ],
   },
